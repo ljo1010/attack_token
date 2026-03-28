@@ -68,7 +68,7 @@
   <h1>Attack Token System</h1>
   <p class="subtitle">동시 공격 인원 제한 AI 관리 플로우</p>
 
-  <svg viewBox="0 0 800 980" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:800px;margin:0 auto;display:block;">
+  <svg viewBox="0 0 920 1080" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:920px;margin:0 auto;display:block;overflow:visible;">
     <defs>
       <marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
         <path d="M0,0 L8,4 L0,8 Z" fill="#666"/>
@@ -142,57 +142,57 @@
 
     <!-- 2차 YES (왼쪽 아래) -->
     <line x1="555" y1="460" x2="460" y2="460" stroke="#00e676" stroke-width="2"/>
-    <line x1="460" y1="460" x2="460" y2="556" stroke="#00e676" stroke-width="2" marker-end="url(#arrow-green)"/>
+    <line x1="460" y1="460" x2="460" y2="576" stroke="#00e676" stroke-width="2" marker-end="url(#arrow-green)"/>
     <text x="505" y="452" text-anchor="middle" fill="#69f0ae" font-size="11" font-weight="700" font-family="Segoe UI">자리 있음</text>
 
-    <rect x="380" y="560" width="160" height="56" rx="10" fill="#0a2a1a" stroke="#00e676" stroke-width="2"/>
-    <text x="460" y="583" text-anchor="middle" fill="#69f0ae" font-size="12" font-weight="600" font-family="Segoe UI">토큰 부여 Add(적)</text>
-    <text x="460" y="602" text-anchor="middle" fill="#69f0ae" font-size="12" font-family="Segoe UI">→ return true</text>
+    <rect x="380" y="580" width="160" height="56" rx="10" fill="#0a2a1a" stroke="#00e676" stroke-width="2"/>
+    <text x="460" y="603" text-anchor="middle" fill="#69f0ae" font-size="12" font-weight="600" font-family="Segoe UI">토큰 부여 Add(적)</text>
+    <text x="460" y="622" text-anchor="middle" fill="#69f0ae" font-size="12" font-family="Segoe UI">→ return true</text>
 
-    <line x1="460" y1="616" x2="460" y2="646" stroke="#00e676" stroke-width="2" marker-end="url(#arrow-green)"/>
+    <line x1="460" y1="636" x2="460" y2="676" stroke="#00e676" stroke-width="2" marker-end="url(#arrow-green)"/>
 
-    <rect x="390" y="650" width="140" height="40" rx="10" fill="#0a2a1a" stroke="#00e676" stroke-width="2"/>
-    <text x="460" y="675" text-anchor="middle" fill="#69f0ae" font-size="14" font-weight="700" font-family="Segoe UI">공격 실행</text>
+    <rect x="390" y="680" width="140" height="40" rx="10" fill="#0a2a1a" stroke="#00e676" stroke-width="2"/>
+    <text x="460" y="705" text-anchor="middle" fill="#69f0ae" font-size="14" font-weight="700" font-family="Segoe UI">공격 실행</text>
 
     <!-- 2차 NO (오른쪽 아래) -->
     <line x1="685" y1="460" x2="760" y2="460" stroke="#ff5252" stroke-width="2"/>
-    <line x1="760" y1="460" x2="760" y2="556" stroke="#ff5252" stroke-width="2" marker-end="url(#arrow-red)"/>
+    <line x1="760" y1="460" x2="760" y2="576" stroke="#ff5252" stroke-width="2" marker-end="url(#arrow-red)"/>
     <text x="725" y="452" text-anchor="middle" fill="#ff8a80" font-size="11" font-weight="700" font-family="Segoe UI">자리 없음</text>
 
-    <rect x="680" y="560" width="160" height="56" rx="10" fill="#2a0a0a" stroke="#ff5252" stroke-width="2"/>
-    <text x="760" y="583" text-anchor="middle" fill="#ff8a80" font-size="12" font-weight="600" font-family="Segoe UI">토큰 거부</text>
-    <text x="760" y="602" text-anchor="middle" fill="#ff8a80" font-size="12" font-family="Segoe UI">→ return false</text>
+    <rect x="680" y="580" width="160" height="56" rx="10" fill="#2a0a0a" stroke="#ff5252" stroke-width="2"/>
+    <text x="760" y="603" text-anchor="middle" fill="#ff8a80" font-size="12" font-weight="600" font-family="Segoe UI">토큰 거부</text>
+    <text x="760" y="622" text-anchor="middle" fill="#ff8a80" font-size="12" font-family="Segoe UI">→ return false</text>
 
-    <line x1="760" y1="616" x2="760" y2="646" stroke="#ff5252" stroke-width="2" marker-end="url(#arrow-red)"/>
+    <line x1="760" y1="636" x2="760" y2="676" stroke="#ff5252" stroke-width="2" marker-end="url(#arrow-red)"/>
 
-    <rect x="690" y="650" width="140" height="40" rx="10" fill="#2a0a0a" stroke="#ff5252" stroke-width="2"/>
-    <text x="760" y="675" text-anchor="middle" fill="#ff8a80" font-size="14" font-weight="700" font-family="Segoe UI">주변 배회</text>
+    <rect x="690" y="680" width="140" height="40" rx="10" fill="#2a0a0a" stroke="#ff5252" stroke-width="2"/>
+    <text x="760" y="705" text-anchor="middle" fill="#ff8a80" font-size="14" font-weight="700" font-family="Segoe UI">주변 배회</text>
 
     <!-- 하단 합류: 공격 완료 -->
     <!-- 왼쪽 브랜치 합류 -->
-    <line x1="160" y1="520" x2="160" y2="780" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <line x1="460" y1="690" x2="460" y2="780" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <line x1="160" y1="780" x2="460" y2="780" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
-    <line x1="400" y1="780" x2="400" y2="816" stroke="#ab47bc" stroke-width="2" marker-end="url(#arrow-purple)"/>
-    <text x="310" y="772" text-anchor="middle" fill="#888" font-size="11" font-family="Segoe UI">공격 완료 시</text>
+    <line x1="160" y1="520" x2="160" y2="820" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="460" y1="720" x2="460" y2="820" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="160" y1="820" x2="460" y2="820" stroke="#555" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <line x1="400" y1="820" x2="400" y2="856" stroke="#ab47bc" stroke-width="2" marker-end="url(#arrow-purple)"/>
+    <text x="310" y="812" text-anchor="middle" fill="#888" font-size="11" font-family="Segoe UI">공격 완료 시</text>
 
     <!-- ReleaseToken -->
-    <rect x="260" y="820" width="280" height="44" rx="10" fill="#1a1a2e" stroke="#ab47bc" stroke-width="2"/>
-    <text x="400" y="847" text-anchor="middle" fill="#ce93d8" font-size="14" font-weight="600" font-family="Segoe UI">ReleaseToken(적) — 토큰 반환</text>
+    <rect x="260" y="860" width="280" height="44" rx="10" fill="#1a1a2e" stroke="#ab47bc" stroke-width="2"/>
+    <text x="400" y="887" text-anchor="middle" fill="#ce93d8" font-size="14" font-weight="600" font-family="Segoe UI">ReleaseToken(적) — 토큰 반환</text>
 
-    <line x1="400" y1="864" x2="400" y2="896" stroke="#ab47bc" stroke-width="2" marker-end="url(#arrow-purple)"/>
+    <line x1="400" y1="904" x2="400" y2="940" stroke="#ab47bc" stroke-width="2" marker-end="url(#arrow-purple)"/>
 
     <!-- 다음 적 -->
-    <rect x="260" y="900" width="280" height="44" rx="10" fill="#1a2a1a" stroke="#4caf50" stroke-width="2"/>
-    <text x="400" y="927" text-anchor="middle" fill="#a5d6a7" font-size="14" font-weight="600" font-family="Segoe UI">다음 적이 토큰 획득 가능</text>
+    <rect x="260" y="944" width="280" height="44" rx="10" fill="#1a2a1a" stroke="#4caf50" stroke-width="2"/>
+    <text x="400" y="971" text-anchor="middle" fill="#a5d6a7" font-size="14" font-weight="600" font-family="Segoe UI">다음 적이 토큰 획득 가능</text>
 
     <!-- 루프백 화살표 -->
-    <path d="M400,944 L400,960 L60,960 L60,120 L258,120" stroke="#666" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#arrow)"/>
+    <path d="M400,988 L400,1010 L60,1010 L60,120 L258,120" stroke="#666" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#arrow)"/>
     <text x="60" y="550" text-anchor="middle" fill="#888" font-size="11" font-family="Segoe UI" transform="rotate(-90,60,550)">다음 적 → RequestToken() 루프</text>
 
     <!-- 배회 적 루프 -->
-    <path d="M760,690 L760,740 L780,740 L780,390 L622,390" stroke="#ff5252" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#arrow-red)"/>
-    <text x="790" y="560" text-anchor="middle" fill="#ff8a80" font-size="10" font-family="Segoe UI" transform="rotate(-90,790,560)">대기 후 재요청</text>
+    <path d="M760,720 L760,770 L850,770 L850,390 L622,390" stroke="#ff5252" stroke-width="1.5" stroke-dasharray="5,3" fill="none" marker-end="url(#arrow-red)"/>
+    <text x="862" y="580" text-anchor="middle" fill="#ff8a80" font-size="10" font-family="Segoe UI" transform="rotate(-90,862,580)">대기 후 재요청</text>
 
   </svg>
 
